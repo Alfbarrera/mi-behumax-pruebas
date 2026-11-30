@@ -1,1 +1,19 @@
-Versión de pruebas inicial. No publicar sobre la aplicación original. Esta versión es un prototipo y debe probarse.\n
+MI BEHUMAX V2 - PROTOTIPO DE PRUEBAS
+
+Contenido:
+- PWA instalable: manifest, iconos 192/512 y service worker.
+- Diseño deportivo grafito/verde lima.
+- Rutinas A/B/C editables y sesión puntual.
+- Selector de método convencional, 3/7 o mixto; el método puede cambiarse por ejercicio durante la sesión.
+- Método 3/7 con dos ciclos de 3-4-5-6-7, temporizador de 15 s entre bloques y 2 min 30 s entre ciclos.
+- Registro de series, pesos, repeticiones, molestias y notas.
+- Calendario mensual con indicadores A/B/C/P y acceso al detalle completo.
+- Historial, mediciones corporales y copia/restauración JSON.
+
+IMPORTANTE:
+Es una primera versión funcional de pruebas, no una versión final validada. La biblioteca de ejercicios es provisional y no representa el catálogo completo oficial de la Behumax 450 PRO. Los ejercicios marcados como "por comprobar" deben verificarse físicamente antes de usarlos. Comprueba especialmente los movimientos, los descansos, la instalación y la persistencia de datos en Android antes de utilizarla como registro principal.
+
+INSTALACIÓN EN GITHUB PAGES:
+Sube el contenido de este ZIP (no la carpeta contenedora) a la raíz del repositorio mi-behumax-pruebas, sustituyendo los archivos anteriores. Espera a que Pages publique y abre la URL en Chrome Android. Usa el menú de Chrome > Instalar aplicación / Añadir a pantalla de inicio.
+
+Los datos se guardan localmente en el navegador de cada dispositivo. Exporta copias JSON periódicamente. Borrar datos del navegador puede borrar el historial.
