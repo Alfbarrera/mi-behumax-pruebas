@@ -1,11 +1,23 @@
-MI BEHUMAX V3 — versión de pruebas
+MI BEHUMAX V4
 
-Instalación/actualización:
-1. Descomprime el ZIP.
-2. En el repositorio mi-behumax-pruebas de GitHub, sube el contenido de esta carpeta a la raíz de main, sustituyendo los archivos existentes.
-3. Mantén la carpeta icons completa.
-4. Espera a que GitHub Pages publique el cambio y abre la aplicación.
+Actualización de la aplicación PWA.
 
-La aplicación guarda los datos en el almacenamiento local del navegador/dispositivo. Antes de actualizar, descarga una copia JSON desde Más > Copias de seguridad. La V3 utiliza una clave de almacenamiento nueva para evitar que la estructura nueva altere datos de versiones previas.
+INSTALACIÓN EN GITHUB PAGES
+1. Descomprime este ZIP.
+2. En el repositorio mi-behumax-pruebas, sustituye los archivos anteriores por los de esta carpeta (incluida la carpeta icons).
+3. Mantén la estructura de carpetas y sube los archivos a la raíz del repositorio.
+4. Confirma los cambios en la rama main y espera a que GitHub Pages publique la actualización.
+5. En el móvil, abre la web instalada/con el navegador y recárgala. Si no se actualiza, cierra la aplicación y vuelve a abrirla.
 
-La biblioteca incluye únicamente los movimientos confirmados como realizables en la Behumax 450 PRO según las comprobaciones comunicadas. Las fichas son instrucciones generales y no sustituyen la comprobación de montaje ni la valoración de tolerancia individual.
+DATOS
+La V4 mantiene la misma clave de almacenamiento local que la V3 para conservar los entrenamientos y mediciones que ya tengas guardados en ese dispositivo. No borres los datos de la aplicación.
+
+NOVEDADES V4
+- Imagen oficial de la Behumax Multigym 450 PRO integrada en la tarjeta de inicio. Se carga desde la web oficial la primera vez; el service worker intenta conservarla en caché para uso posterior sin conexión.
+- Ilustraciones vectoriales esquemáticas en las tarjetas y fichas de los 34 ejercicios confirmados, con grupos musculares resaltados.
+- Registro manual de entrenamientos desde cualquier día pasado o el día actual del calendario, con ejercicios, series, repeticiones, peso individual por serie, duración, molestias y notas.
+- Actualización de caché y nombres de iconos para facilitar la actualización de la PWA.
+- Se mantienen las rutinas A/B/C, entrenamientos puntuales, método 3/7, temporizador libre, calendario mensual y copias JSON.
+
+NOTA
+La fotografía de portada se carga desde la web oficial de Behumax. El resto de la aplicación funciona con sus recursos locales.
