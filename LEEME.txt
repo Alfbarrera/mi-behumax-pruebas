@@ -1,23 +1,20 @@
-MI BEHUMAX V4
-
-Actualización de la aplicación PWA.
+MI BEHUMAX V5
 
 INSTALACIÓN EN GITHUB PAGES
 1. Descomprime este ZIP.
 2. En el repositorio mi-behumax-pruebas, sustituye los archivos anteriores por los de esta carpeta (incluida la carpeta icons).
 3. Mantén la estructura de carpetas y sube los archivos a la raíz del repositorio.
 4. Confirma los cambios en la rama main y espera a que GitHub Pages publique la actualización.
-5. En el móvil, abre la web instalada/con el navegador y recárgala. Si no se actualiza, cierra la aplicación y vuelve a abrirla.
+5. Recarga la web con Ctrl + F5. En el móvil, cierra y vuelve a abrir la PWA si no se actualiza.
 
 DATOS
-La V4 mantiene la misma clave de almacenamiento local que la V3 para conservar los entrenamientos y mediciones que ya tengas guardados en ese dispositivo. No borres los datos de la aplicación.
+Se mantiene la clave de almacenamiento local de V3/V4 para conservar los entrenamientos y mediciones. No borres los datos de la aplicación.
 
-NOVEDADES V4
-- Imagen oficial de la Behumax Multigym 450 PRO integrada en la tarjeta de inicio. Se carga desde la web oficial la primera vez; el service worker intenta conservarla en caché para uso posterior sin conexión.
-- Ilustraciones vectoriales esquemáticas en las tarjetas y fichas de los 34 ejercicios confirmados, con grupos musculares resaltados.
-- Registro manual de entrenamientos desde cualquier día pasado o el día actual del calendario, con ejercicios, series, repeticiones, peso individual por serie, duración, molestias y notas.
-- Actualización de caché y nombres de iconos para facilitar la actualización de la PWA.
-- Se mantienen las rutinas A/B/C, entrenamientos puntuales, método 3/7, temporizador libre, calendario mensual y copias JSON.
+NOVEDADES V5
+- Portada con fotografía oficial de producto de la Behumax Multigym 450 PRO sin persona, para que la máquina sea la protagonista.
+- Rediseño de las ilustraciones de la biblioteca: figura anatómica más definida, equipo de poleas, musculatura destacada, sombreado y acabado gráfico uniforme.
+- Se mantienen las fichas, avisos de hombro/lumbar, rutinas, calendario, registro manual, método 3/7, temporizador y copias de seguridad de V4.
 
-NOTA
-La fotografía de portada se carga desde la web oficial de Behumax. El resto de la aplicación funciona con sus recursos locales.
+IMAGEN
+La fotografía de portada se carga desde la página oficial de Behumax: https://behumax.com/producto/maquina-multifuncion-multigym-450-pro-seminuevo/
+Se necesita conexión a internet para descargarla la primera vez.
